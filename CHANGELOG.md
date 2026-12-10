@@ -11,14 +11,14 @@ workflow publishes the matching section as the GitHub Release notes.
 
 ### Added
 - Tapping a file of a document previews it in the app: images zoom with pinch and double-tap, and PDFs show as scrolling pages with a page counter. The preview has Share and Open with (another app), which is also the way out for a protected or damaged PDF.
-- Documents in Papers have a 3-dot menu on their row with Edit, Share file and Delete (with a confirmation).
+- Documents in Papers have a gear menu on their row with Edit, Share file and Delete (with a confirmation).
 - Tapping a document (from Papers, the timeline, reminders and deadlines, a service's attachments or the vehicle photo) opens a read-only detail screen with its files (open or share each), its details, and Edit and Delete in the header.
 - Share into the app from other apps: PDFs and images become a document (or a vehicle photo), shared text becomes a new expense or reminder, and a backup ZIP opens the import options. You pick the vehicle and confirm in the editor; nothing is saved without you.
 - Share a document file with another app (it goes out under the document's name, not an internal one), and share the costs, fuel and service CSV files of a vehicle from the share button in its header (and the costs CSV from the share button in Statistics).
 - Share or copy an expense, a fill-up, a reminder or the statistics summary (period, spending, distance, top categories, consumption).
 - Share or copy an insurance policy, an ITV inspection or a service record from its row, in the app language and your unit system.
-- Fill-ups, expenses, service records, reminders, insurance policies and ITV inspections have a 3-dot menu on their row with Edit, Share, Copy and Delete (with a confirmation), instead of a share button.
-- Tapping a fill-up, expense, service record, reminder, insurance policy or ITV inspection opens a read-only detail screen (from lists, the timeline and Home) with Share, Copy, Edit and Delete in its header; Edit is also in the row's 3-dot menu.
+- Fill-ups, expenses, service records, reminders, insurance policies and ITV inspections have a gear menu on their row with Edit, Share, Copy and Delete (with a confirmation), instead of a share button.
+- Tapping a fill-up, expense, service record, reminder, insurance policy or ITV inspection opens a read-only detail screen (from lists, the timeline and Home) with Share, Copy, Edit and Delete in its header; Edit is also in the row's gear menu.
 - Share or copy a vehicle card (name, plate, VIN, registration, fuel, engine, odometer) from the vehicle screen.
 - A document can have several files: add more from the document editor, remove any of them, and open each one. Existing documents keep their file. Backups carry every file, and backups from before still import.
 - New app icon: an odometer showing the app's initials, with a monochrome version for themed icons.
@@ -87,7 +87,7 @@ workflow publishes the matching section as the GitHub Release notes.
   plug-in hybrid petrol, diesel or electric. Hybrid and plug-in hybrid are no longer offered as fill-up fuels.
 
 ### Fixed
-- No more black flash when changing the language: the window keeps the app's own theme colour while the screen reloads.
+- No more black flash when changing the language: the screen is no longer rebuilt, so the text changes in place.
 - Fuel cost per km and average price per litre no longer add up fill-ups paid in different currencies.
 - The fill-up form no longer offers Electric while asking for litres.
 
