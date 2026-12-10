@@ -16,17 +16,27 @@ Known limitations and design decisions are in `docs/KNOWN_LIMITATIONS.md`.
 
 ## Screenshots
 
-| Home | Vehicle | Fuel | Service | Statistics |
-|---|---|---|---|---|
-| ![Home](docs/screenshots/01-home.png) | ![Vehicle](docs/screenshots/03-vehicle.png) | ![Fuel](docs/screenshots/04-fuel.png) | ![Service](docs/screenshots/05-service.png) | ![Statistics](docs/screenshots/06-statistics.png) |
+<p>
+  <img src="docs/screenshots/01-home.png" width="180" alt="Home">
+  <img src="docs/screenshots/03-vehicle.png" width="180" alt="Vehicle">
+  <img src="docs/screenshots/04-fuel.png" width="180" alt="Fuel">
+  <img src="docs/screenshots/05-service.png" width="180" alt="Service">
+  <img src="docs/screenshots/06-statistics.png" width="180" alt="Statistics">
+</p>
 
-Dark theme: ![Home, dark](docs/screenshots/07-home-dark.png) ![Fuel, dark](docs/screenshots/08-fuel-dark.png) ![Statistics, dark](docs/screenshots/09-statistics-dark.png)
+Dark theme:
+
+<p>
+  <img src="docs/screenshots/07-home-dark.png" width="180" alt="Home, dark theme">
+  <img src="docs/screenshots/08-fuel-dark.png" width="180" alt="Fuel, dark theme">
+  <img src="docs/screenshots/09-statistics-dark.png" width="180" alt="Statistics, dark theme">
+</p>
 
 More in [`docs/SCREENSHOTS.md`](docs/SCREENSHOTS.md).
 
 ## Download
 
-Signed APKs are attached to each [GitHub Release](../../releases) with a `SHA256SUMS` file. Verify a download with
+Signed APKs are attached to each [GitHub Release](https://github.com/Desvelao/garage-manager/releases) with a `SHA256SUMS` file. Verify a download with
 `sha256sum -c SHA256SUMS --ignore-missing`. Android asks you to allow installing from your browser or file manager.
 
 Everything builds inside Docker; nothing but Docker (and `make`) is needed on the host.
