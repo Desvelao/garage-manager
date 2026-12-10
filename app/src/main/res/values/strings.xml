@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app_name is a build parameter (app.properties), not defined here. -->
+
+    <string name="nav_home">Home</string>
+    <string name="nav_garage">Garage</string>
+    <string name="nav_service">Service</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_section_theme">Theme</string>
+    <string name="settings_section_units">Units</string>
+    <string name="units_metric">Metric (km, L)</string>
+    <string name="units_us">US (mi, gal)</string>
+    <string name="language_system">System default</string>
+    <!-- Each language is shown in its own name, in every locale. -->
+    <string name="language_en" translatable="false">English</string>
+    <string name="language_es" translatable="false">Español</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_version" translatable="false">%1$s v%2$s</string>
+
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s (build %2$d)</string>
+    <string name="about_open">Open link</string>
+    <string name="about_copy">Copy link</string>
+    <string name="about_no_browser">No app found to open the link.</string>
+    <string name="action_cancel">Cancel</string>
+    <!-- Garage and vehicles -->
+    <string name="garage_empty_title">No vehicles yet</string>
+    <string name="garage_empty_body">Add your first vehicle to start tracking its mileage.</string>
+    <string name="vehicle_add">Add vehicle</string>
+    <string name="vehicle_new_title">New vehicle</string>
+    <string name="vehicle_edit_title">Edit vehicle</string>
+    <string name="vehicle_section_basics">Vehicle</string>
+    <string name="vehicle_section_identification">Identification</string>
+    <string name="vehicle_section_purchase">Purchase</string>
+    <string name="vehicle_section_technical">Technical</string>
+    <string name="vehicle_section_other">Other</string>
+    <string name="vehicle_details">Details</string>
+    <string name="vehicle_delete_title">Delete %1$s?</string>
+    <string name="vehicle_delete_body">All its records, documents and reminders are deleted too. This can’t be undone.</string>
+    <string name="field_nickname">Nickname</string>
+    <string name="field_type">Type</string>
+    <string name="field_manufacturer">Make</string>
+    <string name="field_model">Model</string>
+    <string name="field_trim">Version</string>
+    <string name="field_registration_number">Registration number</string>
+    <string name="field_vin">VIN</string>
+    <string name="field_registration_date">Registration date</string>
+    <string name="field_purchase_date">Purchase date</string>
+    <string name="field_purchase_price">Purchase price (€)</string>
+    <string name="field_fuel_type">Fuel</string>
+    <string name="field_engine_capacity">Engine capacity (cc)</string>
+    <string name="field_power">Power (hp)</string>
+    <string name="field_transmission">Transmission</string>
+    <string name="field_color">Colour</string>
+    <string name="field_notes">Notes</string>
+    <string name="field_status">Status</string>
+    <string name="field_initial_odometer">Current odometer (%1$s)</string>
+    <string name="field_date">Date</string>
+    <string name="field_odometer">Odometer (%1$s)</string>
+    <string name="error_required">Required</string>
+    <string name="error_invalid_number">Enter a whole number</string>
+    <string name="error_invalid_amount">Enter an amount, e.g. 12500.50</string>
+    <string name="error_date_in_future">The date can’t be in the future</string>
+    <string name="date_pick">Pick date</string>
+    <string name="date_clear">Clear date</string>
+    <string name="vehicle_type_car">Car</string>
+    <string name="vehicle_type_motorcycle">Motorcycle</string>
+    <string name="vehicle_type_van">Van</string>
+    <string name="vehicle_type_other">Other</string>
+    <string name="fuel_petrol">Petrol</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_hybrid">Hybrid</string>
+    <string name="fuel_plug_in_hybrid">Plug-in hybrid</string>
+    <string name="fuel_electric">Electric</string>
+    <string name="fuel_lpg">LPG</string>
+    <string name="fuel_cng">CNG</string>
+    <string name="fuel_other">Other</string>
+    <string name="transmission_manual">Manual</string>
+    <string name="transmission_automatic">Automatic</string>
+    <string name="status_active">Active</string>
+    <string name="status_sold">Sold</string>
+    <string name="status_archived">Archived</string>
+    <string name="unit_km" translatable="false">%1$s km</string>
+    <string name="unit_mi" translatable="false">%1$s mi</string>
+    <!-- The unit alone, shown beside a number drawn separately. -->
+    <string name="unit_km_label" translatable="false">km</string>
+    <string name="unit_mi_label" translatable="false">mi</string>
+    <string name="unit_cc" translatable="false">%1$s cc</string>
+    <string name="unit_hp">%1$s hp</string>
+
+    <!-- Odometer -->
+    <string name="odometer_title">Odometer</string>
+    <string name="odometer_none">No readings yet</string>
+    <string name="odometer_add">Add reading</string>
+    <string name="odometer_edit">Edit reading</string>
+    <string name="odometer_delete_title">Delete this reading?</string>
+    <string name="odometer_delete_body">The odometer reading is removed. This can’t be undone.</string>
+    <string name="document_file_delete_title">Remove this file?</string>
+    <string name="document_file_delete_body">The file is removed from the document.</string>
+    <string name="odometer_history">Mileage history</string>
+    <string name="odometer_source_initial">Starting mileage</string>
+    <string name="odometer_source_manual">Manual reading</string>
+    <string name="odometer_warning_lower">This is lower than the %1$s reading on %2$s. Odometers don’t usually go down.</string>
+    <string name="odometer_warning_higher">This is higher than the later %1$s reading on %2$s.</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_save_anyway">Save anyway</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_ok">OK</string>
+    <!-- Fuel -->
+    <string name="error_invalid_decimal">Enter a number, e.g. 24.50</string>
+    <string name="error_must_be_positive">Must be more than zero</string>
+    <string name="error_price_or_total">Enter the price or the total</string>
+    <string name="odometer_source_fuel">Fuel fill-up</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_fuel">Fuel</string>
+    <string name="tab_mileage">Mileage</string>
+    <string name="fuel_add">Add fuel</string>
+    <string name="fuel_edit_title">Edit fill-up</string>
+    <string name="fuel_none">No fill-ups yet</string>
+    <string name="fuel_history">Fill-ups</string>
+    <string name="field_litres">Litres</string>
+    <string name="field_gallons">Gallons (US)</string>
+    <string name="field_kwh">Energy (kWh)</string>
+    <string name="field_kg">Quantity (kg)</string>
+    <string name="field_price_per_litre">Price per litre (€)</string>
+    <string name="field_price_per_gallon">Price per gallon (€)</string>
+    <string name="field_price_per_kwh">Price per kWh (€)</string>
+    <string name="field_price_per_kg">Price per kg (€)</string>
+    <string name="field_total">Total (€)</string>
+    <string name="field_station">Fuel station</string>
+    <string name="fuel_total_calculated">Total, calculated</string>
+    <string name="fuel_price_calculated">Price, calculated</string>
+    <string name="fuel_full_tank">Filled the tank completely</string>
+    <string name="fuel_full_charge">Charged the battery to full</string>
+    <string name="fuel_partial_note">Partial fill: the consumption for this stretch is shown after your next full tank.</string>
+    <string name="fuel_partial_charge_note">Partial charge: the consumption for this stretch is shown after your next full charge.</string>
+    <string name="fuel_last_odometer">Last reading: %1$s</string>
+    <string name="fuel_delete_title">Delete this fill-up?</string>
+    <string name="fuel_delete_body">Its odometer reading is deleted too.</string>
+    <string name="fuel_partial">Partial</string>
+    <string name="fuel_litres_value" translatable="false">%1$s L</string>
+    <string name="fuel_gallons_value" translatable="false">%1$s gal</string>
+    <string name="fuel_kwh_value" translatable="false">%1$s kWh</string>
+    <string name="fuel_kg_value" translatable="false">%1$s kg</string>
+    <string name="fuel_consumption_value" translatable="false">%1$s L/100&#160;km</string>
+    <string name="fuel_mpg_value" translatable="false">%1$s mpg</string>
+    <string name="fuel_kwh_per_100km_value" translatable="false">%1$s kWh/100&#160;km</string>
+    <string name="fuel_kwh_per_100mi_value" translatable="false">%1$s kWh/100&#160;mi</string>
+    <string name="fuel_kg_per_100km_value" translatable="false">%1$s kg/100&#160;km</string>
+    <string name="fuel_kg_per_100mi_value" translatable="false">%1$s kg/100&#160;mi</string>
+    <string name="price_per_litre_value" translatable="false">%1$s/L</string>
+    <string name="price_per_gallon_value" translatable="false">%1$s/gal</string>
+    <string name="price_per_kwh_value" translatable="false">%1$s/kWh</string>
+    <string name="price_per_kg_value" translatable="false">%1$s/kg</string>
+    <string name="fuel_consumption_counted">Counted in the next full tank</string>
+    <string name="fuel_consumption_waiting">Waiting for a full tank</string>
+    <string name="fuel_consumption_start">Starting point</string>
+    <string name="fuel_consumption_invalid">Check the odometer value</string>
+    <string name="fuel_stat_consumption">Average consumption</string>
+    <string name="fuel_stat_cost_per_km">Fuel cost per %1$s</string>
+    <string name="fuel_stat_this_month">This month</string>
+    <string name="fuel_stat_this_year">This year</string>
+    <string name="fuel_stat_avg_price">Average price</string>
+    <string name="fuel_stat_not_enough">Needs two full tanks</string>
+    <string name="fuel_stat_basis">Measured over %1$s</string>
+    <!-- Maintenance -->
+    <string name="maint_engine_oil">Engine oil</string>
+    <string name="maint_oil_filter">Oil filter</string>
+    <string name="maint_air_filter">Air filter</string>
+    <string name="maint_fuel_filter">Fuel filter</string>
+    <string name="maint_cabin_filter">Cabin filter</string>
+    <string name="maint_brake_pads">Brake pads</string>
+    <string name="maint_brake_discs">Brake discs</string>
+    <string name="maint_tires">Tyres</string>
+    <string name="maint_battery">Battery</string>
+    <string name="maint_timing_belt">Timing belt</string>
+    <string name="maint_coolant">Coolant</string>
+    <string name="maint_brake_fluid">Brake fluid</string>
+    <string name="maint_transmission_oil">Transmission oil</string>
+    <string name="maint_air_conditioning">Air conditioning</string>
+    <string name="maint_general_inspection">General inspection</string>
+    <string name="maint_repair">Repair</string>
+    <string name="maint_other">Other</string>
+    <string name="odometer_source_maintenance">Service</string>
+    <string name="tab_service">Service</string>
+    <string name="service_log">Log service</string>
+    <string name="service_edit_title">Edit service</string>
+    <string name="service_coming_up">Coming up</string>
+    <string name="service_history">History</string>
+    <string name="service_schedules">Schedules</string>
+    <string name="service_none">No services logged yet</string>
+    <string name="service_no_schedules">No schedules yet. Add the intervals from your vehicle’s manual or your workshop.</string>
+    <string name="schedule_add">Add schedule</string>
+    <string name="schedule_new_title">New schedule</string>
+    <string name="schedule_edit_title">Edit schedule</string>
+    <string name="schedule_intro">Enter the intervals from your vehicle’s maintenance schedule or your workshop. The app doesn’t suggest intervals.</string>
+    <string name="schedule_every_months">Every (months)</string>
+    <string name="schedule_every_km">Every (%1$s)</string>
+    <string name="schedule_whichever">With both, whichever comes first.</string>
+    <string name="schedule_every">Every %1$s</string>
+    <string name="schedule_delete_title">Delete this schedule?</string>
+    <string name="schedule_delete_body">Service records are kept.</string>
+    <string name="field_schedule_name">Name (optional)</string>
+    <string name="due_at_km">At %1$s</string>
+    <string name="due_by_date">By %1$s</string>
+    <string name="due_overdue">Overdue</string>
+    <string name="due_soon">Due soon</string>
+    <string name="due_ok">Up to date</string>
+    <string name="due_no_history">No service logged yet</string>
+    <string name="due_km_left">%1$s left</string>
+    <string name="due_km_over">%1$s over</string>
+    <string name="field_category">Category</string>
+    <string name="field_description">Description</string>
+    <string name="field_workshop">Workshop</string>
+    <string name="field_cost">Cost (€)</string>
+    <string name="field_parts">Parts</string>
+    <string name="field_next_due_date">Next service date</string>
+    <string name="field_next_due_km">Next service at (%1$s)</string>
+    <string name="service_next_section">Next service</string>
+    <string name="service_next_hint">Optional. Leave empty to follow the schedule.</string>
+    <string name="service_delete_title">Delete this service record?</string>
+    <string name="service_delete_body">Its odometer reading, if any, is deleted too.</string>
+    <string name="error_interval_required">Enter months, distance or both</string>
+    <string name="error_already_scheduled">This vehicle already has a schedule for this category</string>
+    <string name="service_overview_empty">Nothing due. Add schedules in a vehicle’s Service tab, or insurance, ITV and reminders in its Papers tab.</string>
+    <plurals name="document_file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="months_count">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="due_days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <plurals name="due_days_over">
+        <item quantity="one">%d day overdue</item>
+        <item quantity="other">%d days overdue</item>
+    </plurals>
+    <!-- Expenses -->
+    <string name="expense_fuel">Fuel</string>
+    <string name="expense_maintenance">Maintenance</string>
+    <string name="expense_repairs">Repairs</string>
+    <string name="expense_insurance">Insurance</string>
+    <string name="expense_vehicle_tax">Vehicle tax</string>
+    <string name="expense_itv">ITV</string>
+    <string name="expense_parking">Parking</string>
+    <string name="expense_tolls">Tolls</string>
+    <string name="expense_cleaning">Cleaning</string>
+    <string name="expense_accessories">Accessories</string>
+    <string name="expense_other">Other</string>
+    <string name="tab_expenses">Expenses</string>
+    <string name="expense_add">Add expense</string>
+    <string name="expense_edit_title">Edit expense</string>
+    <string name="expense_none">No costs yet</string>
+    <string name="expense_hint_auto">Fill-ups, services, insurance premiums and ITV fees are included automatically.</string>
+    <string name="expense_cost_per_km">Cost per %1$s</string>
+    <string name="expense_cost_per_km_basis">Costs in euros over %1$s since the first reading</string>
+    <string name="expense_by_category">This year by category</string>
+    <string name="expense_by_month">This year by month</string>
+    <string name="expense_all">All costs</string>
+    <string name="expense_source_manual">Manual</string>
+    <string name="expense_source_fuel">Fill-up</string>
+    <string name="expense_source_service">Service</string>
+    <string name="expense_none_this_year">No costs in euros this year</string>
+    <string name="field_amount">Amount</string>
+    <string name="field_currency">Currency</string>
+    <string name="expense_delete_title">Delete this expense?</string>
+    <string name="expense_delete_body">This can’t be undone.</string>
+    <!-- Home -->
+    <string name="home_all_vehicles">All vehicles</string>
+    <string name="home_empty_body">Add a vehicle in the Garage to see its mileage, costs and what’s due here.</string>
+    <string name="home_go_to_garage">Go to Garage</string>
+    <string name="home_recent">Recent activity</string>
+    <string name="home_nothing_due">Nothing scheduled</string>
+    <string name="home_no_activity">No activity yet</string>
+    <string name="home_pick_vehicle">Add fuel to which vehicle?</string>
+    <string name="home_vehicles">Vehicles</string>
+    <!-- Phase 2: shared -->
+    <string name="error_end_before_start">Must be after the start date</string>
+    <string name="error_next_due_before_service">Must be after this service</string>
+    <string name="error_out_of_range">Outside the allowed range</string>
+    <!-- The allowed range of a setting: "From 1 to 365". -->
+    <string name="settings_range_hint">From %1$s to %2$s</string>
+    <string name="error_due_required">Enter a date, a mileage or both</string>
+    <string name="error_km_too_large">Check the mileage: it is too large</string>
+    <string name="error_file_required">Choose a file or take a photo</string>
+    <string name="odometer_source_inspection">ITV inspection</string>
+    <string name="tab_papers">Papers</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="expense_source_insurance">Insurance policy</string>
+    <string name="expense_source_itv">ITV inspection</string>
+    <string name="field_expiry_date">Expiry date</string>
+    <string name="field_issue_date">Issue date</string>
+    <!-- Fuel: missed fill-up -->
+    <string name="fuel_missed_previous">I didn’t log the previous fill-up</string>
+    <string name="fuel_missed_previous_hint">The consumption across the gap is not measured, so it is never shown wrong.</string>
+    <string name="fuel_consumption_missed">Not measured: a fill-up was not logged</string>
+    <!-- Documents -->
+    <string name="doc_cat_registration">Registration</string>
+    <string name="doc_cat_itv">ITV</string>
+    <string name="doc_cat_insurance">Insurance</string>
+    <string name="doc_cat_purchase_contract">Purchase contract</string>
+    <string name="doc_cat_maintenance_invoice">Maintenance invoice</string>
+    <string name="doc_cat_repair_invoice">Repair invoice</string>
+    <string name="doc_cat_manual">Manual</string>
+    <string name="doc_cat_warranty">Warranty</string>
+    <string name="doc_cat_photo">Vehicle photo</string>
+    <string name="doc_cat_other">Other</string>
+    <string name="documents_title">Documents</string>
+    <string name="document_add">Add document</string>
+    <string name="document_new_title">New document</string>
+    <string name="document_edit_title">Edit document</string>
+    <string name="document_none">No documents yet</string>
+    <string name="document_none_found">No documents match</string>
+    <string name="field_document_name">Name</string>
+    <string name="field_issuer">Issued by</string>
+    <string name="field_tags">Tags</string>
+    <string name="field_tags_hint">Separated by commas</string>
+    <string name="document_files">Files</string>
+    <string name="document_add_file">Add files</string>
+    <string name="document_remove_file">Remove file</string>
+    <string name="document_take_photo">Take photo</string>
+    <string name="document_pick_image">Gallery</string>
+    <string name="document_file_types">PDF, JPEG, PNG or HEIC, up to 50 MB</string>
+    <string name="document_open">Open</string>
+    <string name="document_no_viewer">No app found to open this file.</string>
+    <string name="document_unsupported">This file type is not supported. Use PDF, JPEG, PNG or HEIC.</string>
+    <string name="document_too_large">The file is larger than 50 MB.</string>
+    <string name="document_read_failed">Couldn’t read the file.</string>
+    <string name="document_duplicate">This vehicle already has a file that is the same as one you added: “%1$s”.</string>
+    <string name="document_delete_title">Delete this document?</string>
+    <string name="document_delete_body">The document and its files are deleted from this phone.</string>
+    <string name="document_file_missing">File missing</string>
+    <string name="document_search">Search name or tag</string>
+    <string name="document_expires">Expires %1$s</string>
+    <string name="document_expired">Expired %1$s</string>
+    <string name="document_size_kb">%1$s KB</string>
+    <string name="document_size_mb">%1$s MB</string>
+    <string name="vehicle_photo_add">Add photo</string>
+    <string name="vehicle_photo_description">Photo of %1$s</string>
+    <string name="service_documents">Invoices and documents</string>
+    <string name="service_attach">Attach document</string>
+    <string name="service_attach_after_save">Save the service first, then attach invoices.</string>
+    <!-- Insurance -->
+    <string name="insurance_title">Insurance</string>
+    <string name="policy_add">Add policy</string>
+    <string name="policy_renew">Renew</string>
+    <string name="policy_new_title">New policy</string>
+    <string name="policy_edit_title">Edit policy</string>
+    <string name="policy_none">No insurance policy yet</string>
+    <string name="field_provider">Insurer</string>
+    <string name="field_policy_number">Policy number</string>
+    <string name="field_start_date">Start date</string>
+    <string name="field_premium">Premium</string>
+    <string name="policy_premium_hint">The premium is included in the expenses as insurance.</string>
+    <string name="policy_period">%1$s – %2$s</string>
+    <string name="policy_delete_title">Delete this policy?</string>
+    <string name="policy_delete_body">This can’t be undone.</string>
+    <!-- ITV -->
+    <string name="itv_title">ITV</string>
+    <string name="inspection_add">Add inspection</string>
+    <string name="inspection_new_title">New inspection</string>
+    <string name="inspection_edit_title">Edit inspection</string>
+    <string name="inspection_none">No inspections yet</string>
+    <string name="field_result">Result</string>
+    <string name="itv_result_favourable">Favourable</string>
+    <string name="itv_result_favourable_defects">Favourable with minor defects</string>
+    <string name="itv_result_unfavourable">Unfavourable</string>
+    <string name="itv_result_negative">Negative</string>
+    <string name="field_next_itv">Next inspection due</string>
+    <string name="itv_next_hint">Copy the date from the inspection report. The app does not calculate ITV dates.</string>
+    <string name="field_itv_station">Inspection centre</string>
+    <string name="field_advisory_notes">Defects and advice</string>
+    <string name="itv_next_due">Next due %1$s</string>
+    <string name="itv_no_next_due">No next date entered</string>
+    <string name="inspection_delete_title">Delete this inspection?</string>
+    <string name="inspection_delete_body">Its odometer reading, if any, is deleted too.</string>
+    <!-- Deadlines -->
+    <string name="deadline_insurance">Insurance</string>
+    <string name="deadline_itv">ITV</string>
+    <string name="deadline_expires">Expires %1$s</string>
+    <!-- Reminders -->
+    <string name="reminders_title">Reminders</string>
+    <string name="reminder_add">Add reminder</string>
+    <string name="reminder_new_title">New reminder</string>
+    <string name="reminder_edit_title">Edit reminder</string>
+    <string name="reminder_none">No reminders</string>
+    <string name="field_reminder_title">Title</string>
+    <string name="field_due_date">Due date</string>
+    <string name="field_due_km">Due at (%1$s)</string>
+    <string name="reminder_due_hint">A date, a mileage or both: whichever comes first.</string>
+    <string name="reminder_repeat_section">Repeat</string>
+    <string name="reminder_repeat_hint">Optional. When you mark it done, the next one is created.</string>
+    <string name="field_repeat_months">Every (months)</string>
+    <string name="field_repeat_km">Every (%1$s)</string>
+    <string name="field_lead_days">Remind me (days before)</string>
+    <string name="reminder_lead_hint">Leave empty to use the setting.</string>
+    <string name="reminder_complete">Mark done</string>
+    <string name="reminder_completed">Done %1$s</string>
+    <string name="reminder_done_section">Done</string>
+    <string name="reminder_delete_title">Delete this reminder?</string>
+    <string name="reminder_delete_body">This can’t be undone.</string>
+    <string name="reminder_cat_maintenance">Maintenance</string>
+    <string name="reminder_cat_itv">ITV</string>
+    <string name="reminder_cat_insurance">Insurance</string>
+    <string name="reminder_cat_vehicle_tax">Vehicle tax</string>
+    <string name="reminder_cat_warranty">Warranty</string>
+    <string name="reminder_cat_custom">Other</string>
+    <string name="reminder_pick_vehicle">Reminder for which vehicle?</string>
+    <!-- Notifications -->
+    <string name="notification_channel_due">Due dates</string>
+    <string name="notification_channel_due_description">Services, insurance, ITV, documents and reminders that are due soon or overdue.</string>
+    <string name="notification_title">%1$s: %2$s</string>
+    <!-- Settings: reminders, backup and export -->
+    <string name="settings_section_reminders">Reminders</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_body">Tell me when something is due soon or overdue</string>
+    <string name="settings_notifications_blocked">Notifications are not allowed for this app yet. Tap to allow them.</string>
+    <string name="settings_notifications_battery">Android decides when to check, to save battery, so a notification can come some hours late.</string>
+    <string name="settings_due_soon">Due soon</string>
+    <string name="settings_due_soon_body">%1$s days or %2$s before</string>
+    <string name="settings_due_soon_days">Days before</string>
+    <string name="settings_due_soon_km">Distance before (%1$s)</string>
+    <string name="settings_section_backup">Backup and export</string>
+    <string name="backup_export">Export backup</string>
+    <string name="backup_export_body">Everything, with documents, in a ZIP file you choose where to keep</string>
+    <string name="backup_import">Import backup</string>
+    <string name="backup_import_body">From a ZIP file exported by this app</string>
+    <string name="backup_exported">Backup saved</string>
+    <string name="backup_export_failed">Couldn’t save the backup</string>
+    <string name="backup_import_title">Import this backup?</string>
+    <string name="backup_import_summary">Vehicles: %1$d · Records: %2$d · Documents: %3$d</string>
+    <string name="backup_merge">Merge</string>
+    <string name="backup_merge_body">Keep what is on this phone and add the backup. Where both have the same record, the one changed last wins.</string>
+    <string name="backup_replace">Replace</string>
+    <string name="backup_replace_body">Delete everything on this phone and load the backup.</string>
+    <!-- An import option and what it does: "Merge: Keep what is on this phone…". -->
+    <string name="backup_option_line">%1$s: %2$s</string>
+    <string name="backup_replace_confirm_title">Replace all data?</string>
+    <string name="backup_replace_confirm_body">Everything on this phone is deleted and replaced by the backup. This can’t be undone.</string>
+    <string name="backup_imported">Backup imported</string>
+    <string name="backup_error_not_backup">This is not a backup made by this app.</string>
+    <string name="backup_error_too_new">This backup comes from a newer version of the app. Update the app first.</string>
+    <string name="backup_error_too_large">The backup is too large.</string>
+    <string name="backup_error_failed">Couldn’t read the file.</string>
+    <string name="backup_working">Working…</string>
+    <string name="backup_hint">Keep backups outside the phone too (a computer or cloud drive): uninstalling the app deletes its data.</string>
+    <string name="export_csv_costs">Export costs (CSV)</string>
+    <string name="export_csv_costs_body">Every cost of every vehicle, for a spreadsheet</string>
+    <string name="export_csv_fuel">Export fuel log (CSV)</string>
+    <string name="export_csv_services">Export service log (CSV)</string>
+    <string name="export_csv_done">CSV file saved</string>
+    <string name="export_csv_failed">Couldn’t save the file</string>
+    <!-- Timeline -->
+    <string name="timeline_none">Nothing to show</string>
+    <string name="timeline_all_years">All years</string>
+    <string name="timeline_kind_purchase">Purchase</string>
+    <string name="timeline_kind_fuel">Fuel</string>
+    <string name="timeline_kind_maintenance">Service</string>
+    <string name="timeline_kind_repair">Repair</string>
+    <string name="timeline_kind_expense">Expense</string>
+    <string name="timeline_kind_insurance">Insurance</string>
+    <string name="timeline_kind_itv">ITV</string>
+    <string name="timeline_kind_document">Document</string>
+    <string name="timeline_kind_mileage">Mileage</string>
+    <string name="timeline_bought">Bought</string>
+    <!-- Statistics -->
+    <string name="stats_last_12_months">Last 12 months</string>
+    <string name="stats_previous_year">Previous year</string>
+    <string name="stats_next_year">Next year</string>
+    <string name="stats_spent">Spent</string>
+    <string name="stats_driven">Driven</string>
+    <string name="stats_driven_unknown">Needs two odometer readings</string>
+    <string name="stats_cost_per_km">Cost per %1$s</string>
+    <string name="stats_by_month">By month</string>
+    <string name="stats_by_category">By category</string>
+    <string name="stats_maintenance">Maintenance by type</string>
+    <string name="stats_consumption">Fuel consumption</string>
+    <string name="stats_consumption_avg">Average over the period: %1$s</string>
+    <string name="stats_consumption_none">No full-to-full stretch measured in this period</string>
+    <string name="stats_mileage">Distance per month</string>
+    <string name="stats_compare">Vehicles compared</string>
+    <string name="stats_no_data">No costs in this period</string>
+    <!-- A date range: "1 Jan 2026 – 31 Dec 2026". -->
+    <string name="stats_period">%1$s – %2$s</string>
+    <string name="stats_currency_note">Figures in %1$s. Other currencies are listed apart and never converted.</string>
+    <string name="stats_col_vehicle">Vehicle</string>
+    <string name="stats_col_spent">Spent</string>
+    <string name="stats_col_cost_km">Cost/%1$s</string>
+    <string name="stats_col_consumption">Consumption</string>
+    <string name="stats_estimated">Distance estimated from odometer readings</string>
+    <string name="stats_chart_months">Months: %1$d. Highest: %2$s (%3$s)</string>
+    <string name="stats_chart_line">Values: %1$d, from %2$s to %3$s</string>
+    <string name="stats_none_value">—</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_more">More options</string>
+    <string name="share_no_app">No app available to share with</string>
+    <string name="share_copied">Copied</string>
+    <string name="share_vehicle_plate">Plate</string>
+    <string name="share_vehicle_vin">VIN</string>
+    <string name="share_vehicle_registered">First registered</string>
+    <string name="share_vehicle_fuel">Fuel</string>
+    <string name="share_vehicle_engine">Engine</string>
+    <string name="share_vehicle_power">Power</string>
+    <string name="share_vehicle_transmission">Transmission</string>
+    <string name="share_vehicle_colour">Colour</string>
+    <string name="share_vehicle_odometer">Odometer</string>
+    <string name="share_engine_cc">%1$s cc</string>
+    <string name="share_power_hp">%1$s hp</string>
+    <string name="share_policy_title">Insurance: %1$s</string>
+    <string name="share_policy_number">Policy number</string>
+    <string name="share_policy_start">Start</string>
+    <string name="share_policy_expiry">Expires</string>
+    <string name="share_premium">Premium</string>
+    <string name="share_notes">Notes</string>
+    <string name="share_itv_title">ITV inspection: %1$s</string>
+    <string name="share_date">Date</string>
+    <string name="share_itv_expiry">Next inspection due</string>
+    <string name="share_odometer">Odometer</string>
+    <string name="share_station">Station</string>
+    <string name="share_cost">Cost</string>
+    <string name="share_service_title">Service: %1$s</string>
+    <string name="share_work">Work</string>
+    <string name="share_workshop">Workshop</string>
+    <string name="share_parts">Parts</string>
+    <string name="share_next_date">Next due date</string>
+    <string name="share_next_odometer">Next due at</string>
+    <string name="share_expense_title">Expense: %1$s</string>
+    <string name="share_description">Description</string>
+    <string name="share_amount">Amount</string>
+    <string name="share_source">Source</string>
+    <string name="share_fuel_title">Fill-up on %1$s</string>
+    <string name="share_fuel_quantity">Quantity</string>
+    <string name="share_fuel_price">Price per unit</string>
+    <string name="share_fuel_total">Total</string>
+    <string name="share_fuel_type">Fuel</string>
+    <string name="share_fuel_full">Full tank</string>
+    <string name="share_yes">Yes</string>
+    <string name="share_no">No</string>
+    <string name="share_reminder_title">Reminder: %1$s</string>
+    <string name="share_reminder_category">Category</string>
+    <string name="share_reminder_due_date">Due date</string>
+    <string name="share_reminder_due_odometer">Due at</string>
+    <string name="share_stats_title">Statistics: %1$s</string>
+    <string name="share_stats_period">Period</string>
+    <string name="share_stats_cost_per_distance">Cost per distance</string>
+    <string name="share_stats_consumption">Average consumption</string>
+    <string name="share_stats_category_item">%1$s %2$s</string>
+    <string name="document_share_file">Share file</string>
+    <string name="document_open_with">Open with…</string>
+    <string name="document_preview_page">Page %1$d of %2$d</string>
+    <string name="document_preview_error">This file cannot be previewed here.</string>
+    <string name="document_preview_password">This PDF is protected. Open it with another app.</string>
+    <string name="document_preview_image">Document image. Pinch or double-tap to zoom.</string>
+    <string name="document_preview_page_description">Page %1$d of %2$d</string>
+    <string name="share_csv_costs">Share costs (CSV)</string>
+    <string name="share_csv_fuel">Share fuel log (CSV)</string>
+    <string name="share_csv_services">Share service log (CSV)</string>
+    <string name="share_target_vehicle">Which vehicle?</string>
+    <string name="share_target_what">Add to the garage as…</string>
+    <string name="share_target_document">Document</string>
+    <string name="share_target_photo">Vehicle photo</string>
+    <string name="share_target_expense">New expense</string>
+    <string name="share_target_reminder">New reminder</string>
+    <string name="share_target_no_vehicle_body">Add a vehicle in the Garage first, then share again.</string>
+    <string name="share_target_backup_title">Backup received</string>
+    <string name="share_target_backup_body">Next you can merge it with your data or replace your data with it. Nothing changes until you confirm.</string>
+    <string name="share_target_continue">Continue</string>
+</resources>

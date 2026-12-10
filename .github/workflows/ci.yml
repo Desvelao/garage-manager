@@ -1,0 +1,38 @@
+name: CI
+
+# The standard check on every push and pull request, so broken tests, lint or R8 problems show up before a release.
+# Same Gradle commands as locally (the Makefile), without the Docker wrapper.
+on:
+  push:
+    branches: ["**"]
+    tags-ignore: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v4
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Test and lint
+        run: make check RUN=
+
+      - name: Release build up to R8 shrinking
+        run: make release-check RUN=

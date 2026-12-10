@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo "Odometer": two odometer drums with the app's initials (JetBrains Mono Bold outlines), the last one
+     lit amber. The letters are artwork: redraw them if APP_NAME in app.properties changes.
+     The dark tile is the adaptive-icon background (@color/ic_launcher_background). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Scaled into the 66dp safe zone so round masks never clip the drums. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.66"
+        android:scaleY="0.66"
+        android:translateY="-2.7">
+        <path
+            android:fillColor="#FF17191C"
+            android:strokeColor="#FF2A2E34"
+            android:strokeWidth="1.5"
+            android:pathData="M23,28h22a7,7 0,0 1,7 7v38a7,7 0,0 1,-7 7h-22a7,7 0,0 1,-7 -7v-38a7,7 0,0 1,7 -7z" />
+        <path
+            android:fillColor="#FFF2F2F2"
+            android:pathData="M34.15 66.36Q31.62 66.36 29.74 65.41Q27.85 64.45 26.82 62.7Q25.78 60.95 25.78 58.59V47.13Q25.78 44.73 26.82 43Q27.85 41.27 29.74 40.31Q31.62 39.36 34.15 39.36Q36.69 39.36 38.55 40.32Q40.42 41.28 41.45 43.01Q42.48 44.74 42.48 47.13H37.98Q37.98 45.28 36.97 44.29Q35.97 43.31 34.14 43.31Q32.31 43.31 31.3 44.29Q30.28 45.27 30.28 47.12V58.59Q30.28 60.42 31.3 61.42Q32.31 62.43 34.14 62.43Q35.97 62.43 36.97 61.42Q37.98 60.42 37.98 58.58V55.92H33.49V52.02H42.48V58.59Q42.48 60.94 41.45 62.69Q40.42 64.44 38.55 65.4Q36.69 66.36 34.15 66.36Z" />
+        <path
+            android:fillColor="#FFFFB020"
+            android:pathData="M63,28h22a7,7 0,0 1,7 7v38a7,7 0,0 1,-7 7h-22a7,7 0,0 1,-7 -7v-38a7,7 0,0 1,7 -7z" />
+        <path
+            android:fillColor="#FF0E0F11"
+            android:pathData="M65.22 66V39.72H70.54L73.09 48.09Q73.48 49.33 73.73 50.37Q73.99 51.4 74.07 51.89Q74.16 51.4 74.4 50.37Q74.63 49.33 74.99 48.07L77.46 39.72H82.78V66H78.58V57.83Q78.58 56.01 78.68 53.9Q78.78 51.79 78.93 49.65Q79.09 47.52 79.28 45.61Q79.47 43.71 79.61 42.29L76.08 54.69H71.99L68.35 42.29Q68.53 43.65 68.71 45.5Q68.89 47.36 69.05 49.47Q69.2 51.58 69.31 53.74Q69.42 55.9 69.42 57.83V66Z" />
+        <path
+            android:fillColor="#FF2A2E34"
+            android:pathData="M17.5,86h73a1.5,1.5 0,0 1,0 3h-73a1.5,1.5 0,0 1,0 -3z" />
+    </group>
+</vector>

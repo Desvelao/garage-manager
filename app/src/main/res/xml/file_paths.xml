@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only these folders can be shared through the FileProvider: stored documents (opened or shared), the camera's
+     temporary photos and the CSV files made for sharing (emptied before each export). Backups are never shared this
+     way: they are written through the Storage Access Framework only. -->
+<paths>
+    <files-path name="documents" path="documents/" />
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="share" path="share/" />
+</paths>
